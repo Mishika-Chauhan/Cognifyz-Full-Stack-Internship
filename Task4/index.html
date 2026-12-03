@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User Registration</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container py-5">
+
+<h2 class="text-center text-white mb-4">User Registration Portal</h2>
+
+<div class="text-center mb-4">
+<button class="btn btn-light me-2" onclick="showSection('formSection')">Registration</button>
+<button class="btn btn-dark" onclick="showSection('userSection')">Users</button>
+</div>
+
+<!-- Registration -->
+
+<div id="formSection" class="card p-4 shadow">
+
+<form id="userForm">
+
+<div class="mb-3">
+<label>Name</label>
+<input type="text" id="name" class="form-control">
+<small id="nameError" class="text-danger"></small>
+</div>
+
+<div class="mb-3">
+<label>Email</label>
+<input type="email" id="email" class="form-control">
+<small id="emailError" class="text-danger"></small>
+</div>
+
+<div class="mb-3">
+<label>Age</label>
+<input type="number" id="age" class="form-control">
+<small id="ageError" class="text-danger"></small>
+</div>
+
+<div class="mb-3">
+<label>Password</label>
+<input type="password" id="password" class="form-control" onkeyup="checkPassword()">
+
+<div class="progress mt-2">
+<div class="progress-bar" id="strengthBar"></div>
+</div>
+
+<small id="strengthText"></small>
+
+</div>
+
+<div class="mb-3">
+<label>Confirm Password</label>
+<input type="password" id="confirm" class="form-control">
+<small id="confirmError" class="text-danger"></small>
+</div>
+
+<button class="btn btn-primary w-100">
+Register
+</button>
+
+</form>
+
+</div>
+
+<!-- Users -->
+
+<div id="userSection" class="d-none">
+
+<div class="card p-4 shadow">
+
+<div class="d-flex justify-content-between mb-3">
+
+<h4>Registered Users</h4>
+
+<input
+type="text"
+id="search"
+class="form-control w-50"
+placeholder="Search User">
+
+</div>
+
+<div class="row" id="userList"></div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
