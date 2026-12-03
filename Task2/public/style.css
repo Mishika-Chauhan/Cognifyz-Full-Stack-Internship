@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#74b9ff,#a29bfe);
+min-height:100vh;
+}
+
+.container{
+max-width:650px;
+margin-top:60px;
+}
+
+.card{
+border:none;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+h2{
+font-weight:600;
+}
+
+.form-control,
+.form-select{
+border-radius:10px;
+}
+
+.form-control:focus,
+.form-select:focus{
+box-shadow:0 0 8px rgba(13,110,253,.4);
+}
+
+.btn{
+border-radius:10px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-2px);
+}
